@@ -489,4 +489,4 @@ The star schema does not change: Medallion changes **how we get there**, and wha
 - **Reconcile:** Bronze rows = valid + flagged + rejected + duplicates (here **10 = 3 + 1 + 5 + 1**).
 
 👉 Now: **Lab 5.1** (30 minutes): the same pipeline on **1,400** messy sales.
-One page to keep: [Medallion in a nutshell](../Medallion_Architecture_in_a_Nutshell.md).
+One page to keep: [Medallion in a nutshell](lecture_notes_02_medallion_in_a_nutshell.md).

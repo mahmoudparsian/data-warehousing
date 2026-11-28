@@ -9,7 +9,7 @@
 ## 🎯 Objective
 
 Build `silver.insurance` from 4 yearly sources so that **every Bronze row has exactly one fate**
-(valid · flagged · rejected · duplicate, as in [week 5](../../week05-Medallion-Architecture-Introduction/Medallion_Architecture_in_a_Nutshell.md)),
+(valid · flagged · rejected · duplicate, as in [week 5](../../week05-Medallion-Architecture-Introduction/slides_and_notebook/lecture_notes_02_medallion_in_a_nutshell.md)),
 every source reconciles, and every test returns 0. Then show how much Silver changes a KPI.
 
 ---

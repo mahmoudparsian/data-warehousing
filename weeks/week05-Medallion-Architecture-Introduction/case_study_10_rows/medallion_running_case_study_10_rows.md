@@ -41,7 +41,7 @@ It is designed for teaching:
 
 # Business Rules
 
-The words follow [Medallion in a nutshell](../Medallion_Architecture_in_a_Nutshell.md): every row ends up **valid**, **flagged**,
+The words follow [Medallion in a nutshell](../slides_and_notebook/lecture_notes_02_medallion_in_a_nutshell.md): every row ends up **valid**, **flagged**,
 **rejected** (quarantined in `silver.rejected` with a reason) or a **duplicate** (removed and counted).
 
 | # | Rule | Fate of the row |

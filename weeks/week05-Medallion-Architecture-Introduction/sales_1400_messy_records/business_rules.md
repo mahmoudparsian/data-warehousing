@@ -1,7 +1,7 @@
 # Business Rules: 1,400 Messy Sales
 
 These are the rules the **business** agreed on for `sale_records_1400_messy.csv`. Silver turns each rule into SQL.
-Words as in [Medallion in a nutshell](../Medallion_Architecture_in_a_Nutshell.md): every row is **valid**, **flagged**, **rejected**
+Words as in [Medallion in a nutshell](../slides_and_notebook/lecture_notes_02_medallion_in_a_nutshell.md): every row is **valid**, **flagged**, **rejected**
 (quarantined in `silver.rejected` with a reason) or a **duplicate** (removed and counted). No row is lost without a count and a reason.
 
 ## Sample data

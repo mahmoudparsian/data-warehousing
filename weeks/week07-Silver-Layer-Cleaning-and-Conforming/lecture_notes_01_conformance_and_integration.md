@@ -43,7 +43,7 @@ Silver   1. align       same column names and types in every source
 Gold     shaped for the business (week 8)
 ```
 
-Same fates and same reconciliation as [week 5](../week05-Medallion-Architecture-Introduction/Medallion_Architecture_in_a_Nutshell.md) and week 6: only the number of sources is new.
+Same fates and same reconciliation as [week 5](../week05-Medallion-Architecture-Introduction/slides_and_notebook/lecture_notes_02_medallion_in_a_nutshell.md) and week 6: only the number of sources is new.
 
 ---
 

@@ -62,7 +62,7 @@ pizza_types ──< pizzas ──< order_details >── orders
 | ⚪ Silver | typed, cleaned, deduplicated tables + reject tables; one enriched `silver.order_lines` | 6 (Lab 6.2), 7 |
 | 🟡 Gold | star schema: `fact_sales` + dimensions; business tables | 8 |
 
-Dashboards and the week 10 story **read** Gold: they are consumers, not a layer. Words as in [Medallion in a nutshell](../../week05-Medallion-Architecture-Introduction/Medallion_Architecture_in_a_Nutshell.md).
+Dashboards and the week 10 story **read** Gold: they are consumers, not a layer. Words as in [Medallion in a nutshell](../../week05-Medallion-Architecture-Introduction/slides_and_notebook/lecture_notes_02_medallion_in_a_nutshell.md).
 
 ---
 

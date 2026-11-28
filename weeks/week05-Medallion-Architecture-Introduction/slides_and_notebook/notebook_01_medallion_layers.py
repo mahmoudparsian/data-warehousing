@@ -18,7 +18,7 @@ def _(mo):
 
     The insurance data from weeks 1–2, with a few realistic problems added by the "source system". We follow **the same rows**
     through Bronze → Silver → Gold and prove, with a reconciliation, that none is lost.
-    Definitions: [Medallion in a nutshell](../Medallion_Architecture_in_a_Nutshell.md).
+    Definitions: [Medallion in a nutshell](lecture_notes_02_medallion_in_a_nutshell.md).
 
     | Layer | Table | Rule |
     |---|---|---|

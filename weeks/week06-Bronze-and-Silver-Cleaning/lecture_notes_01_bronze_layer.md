@@ -24,7 +24,7 @@ Every query on these slides runs on files from week 5 (insurance by year, the 1,
 | append each new batch **once** (idempotent) | load the same file twice |
 
 👉 If a Silver rule turns out wrong, we rebuild Silver **from Bronze**. That only works if Bronze is untouched.
-(The definitions: [Medallion in a nutshell](../week05-Medallion-Architecture-Introduction/Medallion_Architecture_in_a_Nutshell.md).)
+(The definitions: [Medallion in a nutshell](../week05-Medallion-Architecture-Introduction/slides_and_notebook/lecture_notes_02_medallion_in_a_nutshell.md).)
 
 ---
 

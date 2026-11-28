@@ -3,7 +3,7 @@
 > **Optional reference** for weeks 6–7. SQL in [DuckDB](https://duckdb.org) 2.0.
 > **Sections 1–4 run as written** on the small `sales_raw` table created just before them (results filled in). From section 5 on, the examples are
 > **patterns**: table names such as `sales_raw`, `customers` or `exchange_rates` are examples; adapt them to your data.
-> **Vocabulary** (week 5, [Medallion Architecture in a Nutshell](../week05-Medallion-Architecture-Introduction/Medallion_Architecture_in_a_Nutshell.md)):
+> **Vocabulary** (week 5, [Medallion Architecture in a Nutshell](../week05-Medallion-Architecture-Introduction/slides_and_notebook/lecture_notes_02_medallion_in_a_nutshell.md)):
 > every Bronze row is **valid**, **flagged** (kept + a flag column), **rejected** (kept in a reject table with a reason) or a **duplicate**
 > (removed and counted). Where this page says "filter", read: **split** the rows into Silver and a reject table, never a silent `WHERE`.
 

@@ -23,7 +23,7 @@ One small insurance Bronze table, every step on the slides. **Lab 6.2** does the
 | every Bronze row with exactly **one fate** | silent `WHERE … IS NOT NULL` filters |
 | **proven**: reconciled, validated | trusted because it "looks fine" |
 
-**Fates** ([week 5](../week05-Medallion-Architecture-Introduction/Medallion_Architecture_in_a_Nutshell.md)): **valid** · **flagged** (kept, marked) · **rejected** (quarantined with a reason) · **duplicate** (removed, counted).
+**Fates** ([week 5](../week05-Medallion-Architecture-Introduction/slides_and_notebook/lecture_notes_02_medallion_in_a_nutshell.md)): **valid** · **flagged** (kept, marked) · **rejected** (quarantined with a reason) · **duplicate** (removed, counted).
 
 ---
 

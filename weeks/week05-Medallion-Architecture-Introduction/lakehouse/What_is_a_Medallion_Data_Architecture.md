@@ -7,7 +7,7 @@ Medallion data architecture is a data design pattern, often called a "multi-hop"
 
 progressively improving its structure and quality for analytics. It ensures data reliability, auditability, and efficiency.
 
-> **In this course** the layers have exactly the meanings in [Medallion in a nutshell](../Medallion_Architecture_in_a_Nutshell.md): Bronze as received (never fixed), Silver with every row valid, flagged, rejected or a counted duplicate, Gold built only from Silver.
+> **In this course** the layers have exactly the meanings in [Medallion in a nutshell](../slides_and_notebook/lecture_notes_02_medallion_in_a_nutshell.md): Bronze as received (never fixed), Silver with every row valid, flagged, rejected or a counted duplicate, Gold built only from Silver.
 
 ----------
 

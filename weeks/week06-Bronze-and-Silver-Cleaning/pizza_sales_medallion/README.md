@@ -28,7 +28,7 @@ pizza_types ──< pizzas ──< order_details >── orders
 ## 📋 The shop's business rules (for Silver)
 
 Every row ends up **valid**, **rejected** (kept in a reject table with a reason) or a **duplicate** (removed, counted):
-the words of [Medallion in a nutshell](../../week05-Medallion-Architecture-Introduction/Medallion_Architecture_in_a_Nutshell.md).
+the words of [Medallion in a nutshell](../../week05-Medallion-Architecture-Introduction/slides_and_notebook/lecture_notes_02_medallion_in_a_nutshell.md).
 
 | # | Table | Rule | Fate |
 |---|---|---|---|

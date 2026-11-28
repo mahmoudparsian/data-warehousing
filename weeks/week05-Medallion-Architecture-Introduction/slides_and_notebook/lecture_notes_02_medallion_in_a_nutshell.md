@@ -11,7 +11,7 @@ title: Medallion Architecture in a Nutshell
 
 #  🟫 Bronze → ⚪ Silver → 🟡 Gold
 
-![w:600](./images/medallion_architecture_0.webp)
+![w:600](../images/medallion_architecture_0.webp)
 
 A **layered design** for a data warehouse or lakehouse: data moves from **as received** (Bronze) to **trusted** (Silver)
 to **business-ready** (Gold), and every layer is **kept**. The name comes from Databricks; the idea works in any database (DuckDB included).
@@ -87,9 +87,9 @@ Some pipelines keep flagged rows in a table of their own (the 18K example: `silv
 
 # Worked Examples (in This Order)
 
-1. [10-rows case study](./case_study_10_rows): every kind of problem in 10 rows, traced through all three layers to a star schema. **Start here.**
-2. [Session 1 slides](./slides_and_notebook/lecture_notes_01_medallion_architecture.md): the same 10 rows, one slide per step, with the reconciliation `10 = 3 + 1 + 5 + 1`.
-3. **Lab 5.1:** the same pipeline on 1,400 messy sales ([`sales_1400_messy_records`](./sales_1400_messy_records): data + business rules).
-4. Bigger: [`sales_1200_clean_records`](./sales_1200_clean_records) (clean) · [`sales_18K_messy_records`](./sales_18K_messy_records) (18,000 rows).
-5. Session 2: the same layers as **files** (Parquet) in a lakehouse: [slides](./slides_and_notebook/lecture_notes_02_lakehouse_with_duckdb.md).
+1. [10-rows case study](../case_study_10_rows/): every kind of problem in 10 rows, traced through all three layers to a star schema. **Start here.**
+2. [Session 1 slides](lecture_notes_03_medallion_architecture.md): the same 10 rows, one slide per step, with the reconciliation `10 = 3 + 1 + 5 + 1`.
+3. **Lab 5.1:** the same pipeline on 1,400 messy sales ([`sales_1400_messy_records`](../sales_1400_messy_records/): data + business rules).
+4. Bigger: [`sales_1200_clean_records`](../sales_1200_clean_records/) (clean) · [`sales_18K_messy_records`](../sales_18K_messy_records/) (18,000 rows).
+5. Session 2: the same layers as **files** (Parquet) in a lakehouse: [slides](lecture_notes_05_lakehouse_with_duckdb.md).
 6. Weeks 6–9: the pizza shop, end to end (Bronze + Silver in weeks 6–7, Gold in week 8, incremental loads in week 9).

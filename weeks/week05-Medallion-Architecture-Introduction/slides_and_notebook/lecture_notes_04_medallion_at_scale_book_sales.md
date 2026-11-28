@@ -19,7 +19,7 @@ style: |
 # 🧠 Medallion Architecture at Scale
 ## The same three layers on 21,000 messy book sales
 
-Worked example 2 (after the [10-row case study](case_study_10_rows/)). Data: the week 3 [messy book seller](../week03-Classic-Data-Warehousing/book_seller_basic_dw_messy_data/).
+Worked example 2 (after the [10-row case study](../case_study_10_rows/)). Data: the week 3 [messy book seller](../../week03-Classic-Data-Warehousing/book_seller_basic_dw_messy_data/).
 Week 3 cleaned it with classic ETL; now every step is a **layer**, every row has a **fate**, and the result **reconciles**.
 
 ---
@@ -32,7 +32,7 @@ Week 3 cleaned it with classic ETL; now every step is a **layer**, every row has
 | ⚪ Silver | typed, standardized, **rules applied**; every row valid, flagged, rejected or duplicate | `silver.sales`, `silver.rejected`, `silver.books` |
 | 🟡 Gold | shaped for business questions | `gold.fact_sales`, `gold.dim_book`, `gold.dim_location`, `gold.dim_date`, `gold.revenue_by_genre` |
 
-**Three** layers; dashboards and BI tools are **consumers** of Gold. Definitions: [Medallion in a nutshell](Medallion_Architecture_in_a_Nutshell.md).
+**Three** layers; dashboards and BI tools are **consumers** of Gold. Definitions: [Medallion in a nutshell](lecture_notes_02_medallion_in_a_nutshell.md).
 
 ---
 
@@ -45,11 +45,11 @@ CREATE SCHEMA IF NOT EXISTS gold;
 
 CREATE OR REPLACE TABLE bronze.sales_raw AS
 SELECT *, 'sales.csv' AS _source_file, current_timestamp AS _ingested_at
-FROM read_csv('../week03-Classic-Data-Warehousing/book_seller_basic_dw_messy_data/data/sales.csv', all_varchar = true);
+FROM read_csv('../../week03-Classic-Data-Warehousing/book_seller_basic_dw_messy_data/data/sales.csv', all_varchar = true);
 
 CREATE OR REPLACE TABLE bronze.books_raw AS
 SELECT *, 'books.csv' AS _source_file, current_timestamp AS _ingested_at
-FROM read_csv('../week03-Classic-Data-Warehousing/book_seller_basic_dw_messy_data/data/books.csv', all_varchar = true);
+FROM read_csv('../../week03-Classic-Data-Warehousing/book_seller_basic_dw_messy_data/data/books.csv', all_varchar = true);
 
 SELECT 'bronze.sales_raw' AS table_name, COUNT(*) AS n_rows FROM bronze.sales_raw
 UNION ALL SELECT 'bronze.books_raw', COUNT(*) FROM bronze.books_raw;

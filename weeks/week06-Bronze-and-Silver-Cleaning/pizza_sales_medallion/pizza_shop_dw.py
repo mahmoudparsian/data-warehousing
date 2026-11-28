@@ -18,7 +18,7 @@ def _(mo):
 
     The whole week 6 pipeline in one notebook (Labs 6.1 and 6.2 do the same steps, one question at a time).
     Story and rules: [`pizza_dw_story.md`](pizza_dw_story.md) · [`README.md`](README.md). Words as in
-    [Medallion in a nutshell](../../week05-Medallion-Architecture-Introduction/Medallion_Architecture_in_a_Nutshell.md).
+    [Medallion in a nutshell](../../week05-Medallion-Architecture-Introduction/slides_and_notebook/lecture_notes_02_medallion_in_a_nutshell.md).
 
     | Layer | Tables |
     |---|---|
