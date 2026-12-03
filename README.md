@@ -184,6 +184,7 @@ All pages are in [`course_information/`](course_information/).
 | 🕐 [Office hours](course_information/office_hours.md) | How to ask questions: in class, office hours, Camino Discussions; teaching assistant |
 | 📝 [Midterm exam](course_information/midterm_exam.md) | Date, format and rules of the midterm |
 | 🎓 [Final exam](course_information/final_exam.md) | Date, format and rules of the final exam |
+| 📵 [Phones and devices during exams](course_information/exam_device_policy.md) | Put away and not visible during the midterm and final; phone only for login in the first 2 minutes |
 | 💻 [Required software](course_information/required_software.md) | DuckDB, Python 3.11+, Marimo, Tableau (setup steps in Week 0) |
 | 📚 [Required books](course_information/required_books.md) | Textbooks and free online tutorials for data warehousing and the lakehouse |
 | 🐍 [Python tutorials](course_information/python_tutorials.md) | Free Python guides and tutorials |
