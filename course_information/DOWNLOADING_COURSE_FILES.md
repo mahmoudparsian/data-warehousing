@@ -2,13 +2,38 @@
 
 [← Course home](../README.md) · **Course information**
 
-## 📦 One ZIP File per Week — No Git Needed
+There are **three ways** to get the course files. Pick the one that suits you:
+
+| # | Route | Best for | Account needed? |
+|:-:|---|---|:-:|
+| 1 | [**GitHub in your web browser**](#1-github-in-your-web-browser) | Reading slides and notebooks online; grabbing a single file | No |
+| 2 | [**Download a ZIP file**](#2-download-a-zip-file--no-git-needed) | One week, ready to run | No |
+| 3 | [**GitHub Desktop**](#3-github-desktop--optional) | The whole course on your laptop, updated with one click | Yes (free) |
+
+Routes 2 and 3 give you the same files. Route 2 is all you need; route 3 is
+optional.
+
+## 1. GitHub in Your Web Browser
+
+Open the course repository:
+**<https://github.com/mahmoudparsian/data-warehousing>**. No account, nothing to install.
+
+- **Read online:** click through the folders. GitHub shows slides (`.md`)
+  and `README.md` files as formatted pages, and PDFs in the browser.
+- **Download one file:** open the file, then click the **Download raw
+  file** button (⤓) at the top right of the file view. A notebook usually
+  also needs its data folder, so to *run* notebooks use route 2 or 3.
+- **Download everything once:** on the repository page, green **Code**
+  button → **Download ZIP**. You get the whole course (large, and no
+  automatic updates: download again to get new files).
+
+## 2. Download a ZIP File — No Git Needed
 
 You do **not** need git. Each week of the course is ready as **one ZIP file**: slides, notebooks, data, and — once they are
 released in class — that week's labs. Click a link, unzip the file, and you have everything for that week, **including the
 data from earlier weeks that its notebooks and labs read** (for example, weeks 7–10 include week 6's pizza-shop data).
 
-## ⬇️ Weeks
+### ⬇️ Weeks
 
 | Week | Topic | Download |
 |:---:|---|---|
@@ -29,7 +54,7 @@ data from earlier weeks that its notebooks and labs read** (for example, weeks 7
 **Labs:** a week's labs are released in class, at the start of the session. About a minute later, that week's ZIP holds them
 too (in its `labs/` folder). Download the ZIP again after the release.
 
-## 🗂️ What Is Inside a ZIP File
+### 🗂️ What Is Inside a ZIP File
 
 Each ZIP file holds **one folder**, laid out exactly like the course repository, so every notebook finds its data:
 
@@ -44,7 +69,7 @@ week07-Silver-Layer-Cleaning-and-Conforming.zip
 
 Keep the folders exactly as they come out of the ZIP — don't move a notebook out of its folder, or it can't find its data.
 
-## 🍎 On a MacBook
+### 🍎 On a MacBook
 
 Example: week 7's first lab.
 
@@ -65,7 +90,7 @@ Example: week 7's first lab.
 For the week's own notebook, `cd` into the week folder itself (one level up from `labs/`). Each week's `README.md` lists its
 notebooks.
 
-## 🪟 On Windows
+### 🪟 On Windows
 
 Example: week 7's first lab.
 
@@ -89,7 +114,7 @@ Example: week 7's first lab.
 
 If `marimo` is "not recognized", see [Week 0: software setup](../weeks/week00-outline-and-TOC/README.md).
 
-## 🔄 Getting Updates
+### 🔄 Getting Updates
 
 The ZIP files are **rebuilt automatically** about one minute after the course files change (for example, when a week's labs
 are released). The link always gives the newest version.
@@ -100,22 +125,36 @@ download unzips into a new folder (e.g. `MSIS-2419-week07-… 2`); on Windows **
 When the files were last updated: the
 [Releases page](https://github.com/mahmoudparsian/data-warehousing/releases/tag/weekly-zips), line **"Last updated"**.
 
-## 🖥️ Optional: Stay Up to Date with GitHub Desktop
+## 3. GitHub Desktop — Optional
 
-The ZIP files above are all you need. If you would rather get every update
+The ZIP files of route 2 are all you need. If you would rather get every update
 with one click, you can use the free
 [GitHub Desktop](https://desktop.github.com/) app (Mac and Windows).
 This is **optional**.
 
-**Do I need a GitHub account?** No. The course repository is public, so you
-can download it without signing in. A free account doesn't hurt, but the
-course never asks for one.
+**You need a free GitHub account.** GitHub Desktop asks you to sign in.
+You won't upload anything: the account is only used to download the course.
+
+**Once: create your GitHub account (about 5 minutes)**
+
+1. Go to [github.com/signup](https://github.com/signup).
+2. Enter your email (your SCU email or a personal one), a password, and a
+   **username** (it is public, so a professional one, e.g. `jsmith-dev`).
+3. Solve the short puzzle, then type the **code GitHub emails you**.
+4. If GitHub asks about a plan, choose **Free**. You can skip the
+   personalization questions.
+5. If GitHub ever asks you to set up **two-factor authentication**, follow
+   its steps (an authenticator app on your phone, or a passkey).
+
+Already have a GitHub account? Use it.
 
 **Once: download the course**
 
 1. Install GitHub Desktop and open it.
-2. On the welcome screen, **skip** signing in. If it asks for a name and
-   email for Git, any values are fine (you won't upload anything).
+2. Click **Sign in to GitHub.com**. Your browser opens: sign in with your
+   GitHub account and click **Authorize**, then go back to GitHub Desktop.
+   If it asks you to **configure Git** (name and email), keep the values
+   it suggests and click **Finish**.
 3. **File → Clone repository… → URL** tab, paste
    `https://github.com/mahmoudparsian/data-warehousing`, choose a folder (for
    example `Documents/GitHub`), and click **Clone**.
